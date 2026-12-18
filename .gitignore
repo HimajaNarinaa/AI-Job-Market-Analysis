@@ -12,6 +12,7 @@ README-local.md
 /presentation/
 /docs/*.key
 /docs/*.pptx
+!/docs/slides.pptx
 /docs/*.py
 /*.py
 /run.sh
