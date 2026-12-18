@@ -1,4 +1,4 @@
-,average_precision
+model,average_precision
 Majority,0.034700840475992346
 Naive Bayes,0.3033542320276646
 Logistic regression,0.2837848921349269
