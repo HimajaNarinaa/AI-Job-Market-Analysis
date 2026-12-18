@@ -1,6 +1,6 @@
 # Big Data Analysis of Job Market Trends and AI-Driven Skill Demand
 
-[Colab notebook with saved outputs](Market.ipynb) · [Report](docs/report.pdf) · [Results](results/) · [Download archive.zip](https://github.com/HimajaNarinaa/AI-Job-Market-Analysis/releases/download/dataset-v1/archive.zip)
+[Colab notebook with saved outputs](Market.ipynb) · [Report (PDF)](docs/report.pdf) · [PowerPoint slides](docs/slides.pptx) · [Results](results/) · [Download archive.zip](https://github.com/HimajaNarinaa/AI-Job-Market-Analysis/releases/download/dataset-v1/archive.zip)
 
 This project uses PySpark to extract 51 skill groups and terms from 123,849 LinkedIn postings. It compares title-based classifiers on employers held out from training. The target is an AI keyword match in the description. Mentions can include company boilerplate. Most postings are from April 2024, so the results describe a snapshot.
 
