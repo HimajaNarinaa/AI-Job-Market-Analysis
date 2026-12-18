@@ -1,0 +1,389 @@
+industry,postings,ai_jobs,ai_pct
+Hospitals and Health Care,17762,234,1.32
+Retail,10731,52,0.48
+IT Services and IT Consulting,10039,820,8.17
+Staffing and Recruiting,8261,134,1.62
+Financial Services,7964,396,4.97
+Software Development,4852,1154,23.78
+Manufacturing,3550,30,0.85
+Construction,3305,22,0.67
+Banking,2745,56,2.04
+Insurance,2576,66,2.56
+Hospitality,2417,18,0.74
+Pharmaceutical Manufacturing,2403,78,3.25
+Real Estate,2313,25,1.08
+Telecommunications,2074,90,4.34
+Non-profit Organizations,2033,26,1.28
+Industrial Machinery Manufacturing,2030,22,1.08
+Biotechnology Research,1955,77,3.94
+Motor Vehicle Manufacturing,1923,40,2.08
+Food and Beverage Services,1865,14,0.75
+Advertising Services,1839,69,3.75
+Business Consulting and Services,1784,116,6.5
+Accounting,1691,40,2.37
+Higher Education,1661,56,3.37
+Medical Equipment Manufacturing,1587,56,3.53
+,1536,31,2.02
+Government Administration,1507,13,0.86
+"Technology, Information and Internet",1503,358,23.82
+Wellness and Fitness Services,1469,22,1.5
+Defense and Space Manufacturing,1446,159,11.0
+"Transportation, Logistics, Supply Chain and Storage",1411,16,1.13
+Food and Beverage Manufacturing,1366,10,0.73
+Retail Apparel and Fashion,1333,17,1.28
+Civil Engineering,1329,7,0.53
+"Appliances, Electrical, and Electronics Manufacturing",1285,48,3.74
+Medical Practices,1222,5,0.41
+Information Services,1164,121,10.4
+Oil and Gas,1151,19,1.65
+"Technology, Information and Media",1147,142,12.38
+Environmental Services,1146,4,0.35
+Law Practice,1081,38,3.52
+Utilities,1009,21,2.08
+Aviation and Aerospace Component Manufacturing,998,37,3.71
+Chemical Manufacturing,959,23,2.4
+Restaurants,955,5,0.52
+Wholesale Building Materials,944,5,0.53
+Education Administration Programs,921,7,0.76
+Truck Transportation,921,11,1.19
+Computer and Network Security,917,346,37.73
+Entertainment Providers,898,38,4.23
+Engineering Services,897,286,31.88
+Investment Management,882,39,4.42
+Legal Services,878,23,2.62
+Consumer Services,818,12,1.47
+Mental Health Care,810,3,0.37
+Human Resources Services,806,65,8.06
+Research Services,709,48,6.77
+Facilities Services,617,4,0.65
+Information Technology & Services,610,38,6.23
+Investment Banking,597,22,3.69
+Civic and Social Organizations,574,6,1.05
+Machinery Manufacturing,554,5,0.9
+Primary and Secondary Education,553,1,0.18
+Wholesale,538,4,0.74
+Airlines and Aviation,532,14,2.63
+Packaging and Containers Manufacturing,526,2,0.38
+Architecture and Planning,523,4,0.76
+Semiconductor Manufacturing,496,90,18.15
+Automation Machinery Manufacturing,473,20,4.23
+Marketing Services,461,36,7.81
+Security and Investigations,458,5,1.09
+Individual and Family Services,453,0,0.0
+Professional Services,450,29,6.44
+Veterinary Services,415,8,1.93
+Design Services,391,12,3.07
+Computer Hardware Manufacturing,378,79,20.9
+Public Safety,367,4,1.09
+Services for Renewable Energy,342,19,5.56
+Broadcast Media Production and Distribution,340,8,2.35
+Public Relations and Communications Services,333,7,2.1
+Travel Arrangements,317,13,4.1
+Health and Human Services,296,9,3.04
+Personal Care Product Manufacturing,292,4,1.37
+Retail Office Equipment,280,3,1.07
+Freight and Package Transportation,275,0,0.0
+Business Content,273,1,0.37
+Computers and Electronics Manufacturing,272,27,9.93
+Venture Capital and Private Equity Principals,271,14,5.17
+Renewable Energy Semiconductor Manufacturing,262,11,4.2
+Wireless Services,255,4,1.57
+E-Learning Providers,254,12,4.72
+Retail Luxury Goods and Jewelry,252,5,1.98
+Education,248,10,4.03
+Retail Groceries,235,0,0.0
+Mining,234,0,0.0
+Warehousing and Storage,226,8,3.54
+Sporting Goods Manufacturing,223,0,0.0
+Book and Periodical Publishing,199,7,3.52
+Plastics Manufacturing,196,0,0.0
+Media Production,193,7,3.63
+Internet Marketplace Platforms,188,8,4.26
+Events Services,186,3,1.61
+Furniture and Home Furnishings Manufacturing,185,1,0.54
+Education Management,184,0,0.0
+Building Construction,175,2,1.14
+Public Health,172,1,0.58
+Spectator Sports,172,6,3.49
+Government Relations Services,169,9,5.33
+Capital Markets,168,12,7.14
+Textile Manufacturing,168,0,0.0
+Paper and Forest Product Manufacturing,167,1,0.6
+IT System Custom Software Development,157,21,13.38
+Gambling Facilities and Casinos,153,8,5.23
+Armed Forces,147,12,8.16
+International Trade and Development,133,0,0.0
+Farming,126,4,3.17
+Human Resources,126,1,0.79
+Outsourcing and Offshoring Consulting,126,15,11.9
+Beverage Manufacturing,124,0,0.0
+"Electric Power Transmission, Control, and Distribution",118,2,1.69
+Market Research,108,11,10.19
+Professional Training and Coaching,103,6,5.83
+Administrative and Support Services,102,0,0.0
+Leasing Non-residential Real Estate,101,0,0.0
+Computer Games,99,14,14.14
+Computer Networking Products,99,18,18.18
+Non-profit Organization Management,99,1,1.01
+Printing Services,99,2,2.02
+Apparel & Fashion,98,0,0.0
+Electric Power Generation,91,0,0.0
+Food and Beverage Retail,91,1,1.1
+Online Audio and Video Media,91,9,9.89
+Data Infrastructure and Analytics,89,18,20.22
+Insurance Agencies and Brokerages,87,1,1.15
+Electrical Equipment Manufacturing,86,4,4.65
+Law Enforcement,84,0,0.0
+Translation and Localization,84,22,26.19
+Hospitals,83,1,1.2
+Automotive,80,9,11.25
+Consumer Goods,77,0,0.0
+Internet News,75,3,4.0
+Retail Health and Personal Care Products,74,0,0.0
+IT System Data Services,73,10,13.7
+"Agriculture, Construction, Mining Machinery Manufacturing",72,5,6.94
+Retail Pharmacies,72,3,4.17
+Religious Institutions,69,1,1.45
+Executive Offices,65,1,1.54
+Biotechnology,64,4,6.25
+"Museums, Historical Sites, and Zoos",64,0,0.0
+"Health, Wellness & Fitness",60,0,0.0
+HVAC and Refrigeration Equipment Manufacturing,57,0,0.0
+Hotels and Motels,57,0,0.0
+IT System Testing and Evaluation,57,11,19.3
+Medical Device,56,2,3.57
+Office Administration,56,0,0.0
+Engines and Power Transmission Equipment Manufacturing,52,0,0.0
+Alternative Medicine,51,0,0.0
+Recreational Facilities,49,0,0.0
+"Glass, Ceramics and Concrete Manufacturing",48,0,0.0
+Motor Vehicle Parts Manufacturing,47,5,10.64
+Repair and Maintenance,47,0,0.0
+Retail Motor Vehicles,47,0,0.0
+Renewable Energy Equipment Manufacturing,46,0,0.0
+Maritime Transportation,45,1,2.22
+Robotics Engineering,45,8,17.78
+Transportation/Trucking/Railroad,45,0,0.0
+Dairy Product Manufacturing,43,0,0.0
+Food & Beverages,43,0,0.0
+Food Production,43,0,0.0
+Wholesale Food and Beverage,43,0,0.0
+Renewable Energy Power Generation,41,1,2.44
+Shipbuilding,41,10,24.39
+Fundraising,40,0,0.0
+Internet Publishing,40,11,27.5
+Musicians,40,4,10.0
+Insurance Carriers,38,0,0.0
+"Oil, Gas, and Mining",38,0,0.0
+Operations Consulting,38,1,2.63
+Fabricated Metal Products,37,0,0.0
+IT System Operations and Maintenance,37,0,0.0
+Rail Transportation,36,1,2.78
+Railroad Equipment Manufacturing,36,0,0.0
+Tobacco Manufacturing,36,0,0.0
+Building Materials,35,0,0.0
+International Affairs,35,2,5.71
+Social Networking Platforms,35,4,11.43
+Military and International Affairs,34,0,0.0
+Performing Arts,34,1,2.94
+Public Policy Offices,34,0,0.0
+Philanthropic Fundraising Services,33,2,6.06
+Strategic Management Services,33,1,3.03
+Writing and Editing,33,0,0.0
+Commercial and Service Industry Machinery Manufacturing,31,0,0.0
+Interior Design,31,1,3.23
+Nursing Homes and Residential Care Facilities,31,0,0.0
+Space Research and Technology,31,3,9.68
+Renewables & Environment,30,0,0.0
+Retail Building Materials and Garden Equipment,30,0,0.0
+Defense & Space,29,0,0.0
+Holding Companies,28,0,0.0
+Home Health Care Services,28,2,7.14
+Photography,28,18,64.29
+Semiconductors,28,2,7.14
+"Air, Water, and Waste Program Management",27,1,3.7
+Courts of Law,27,9,33.33
+Specialty Trade Contractors,27,0,0.0
+Agricultural Chemical Manufacturing,26,1,3.85
+"Movies, Videos, and Sound",26,3,11.54
+Entertainment,25,0,0.0
+Equipment Rental Services,25,0,0.0
+Insurance and Employee Benefit Funds,25,1,4.0
+Mechanical Or Industrial Engineering,25,0,0.0
+Political Organizations,25,0,0.0
+Security Systems Services,25,1,4.0
+Chemical Raw Materials Manufacturing,24,0,0.0
+"Paint, Coating, and Adhesive Manufacturing",24,0,0.0
+Sports and Recreation Instruction,24,0,0.0
+Artists and Writers,23,19,82.61
+Data Security Software Products,23,2,8.7
+Primary Metal Manufacturing,23,0,0.0
+Consumer Electronics,22,1,4.55
+Nanotechnology Research,22,0,0.0
+Administration of Justice,21,8,38.1
+"Retail Appliances, Electrical, and Electronic Equipment",21,0,0.0
+Housing and Community Development,20,1,5.0
+Retail Art Supplies,20,0,0.0
+Telephone Call Centers,20,1,5.0
+Utilities Administration,20,0,0.0
+Apparel Manufacturing,19,0,0.0
+Fisheries,19,0,0.0
+Graphic Design,19,0,0.0
+IT System Design Services,19,2,10.53
+Retail Furniture and Home Furnishings,19,0,0.0
+Wholesale Import and Export,19,0,0.0
+Office Furniture and Fixtures Manufacturing,18,1,5.56
+Community Development and Urban Planning,17,0,0.0
+Golf Courses and Country Clubs,17,0,0.0
+Investment Advice,17,0,0.0
+Luxury Goods & Jewelry,16,0,0.0
+Plastics and Rubber Product Manufacturing,16,0,0.0
+Think Tanks,16,5,31.25
+IT System Training and Support,15,0,0.0
+Newspaper Publishing,15,2,13.33
+Research,15,1,6.67
+Wholesale Alcoholic Beverages,15,0,0.0
+Fire Protection,14,0,0.0
+Metal Treatments,14,0,0.0
+Metalworking Machinery Manufacturing,14,0,0.0
+Robot Manufacturing,14,1,7.14
+Transportation Programs,14,0,0.0
+Audio and Video Equipment Manufacturing,13,0,0.0
+Aviation & Aerospace,13,0,0.0
+E-learning,13,2,15.38
+IT System Installation and Disposal,13,1,7.69
+Architectural and Structural Metal Manufacturing,12,1,8.33
+Fashion Accessories Manufacturing,12,0,0.0
+Ground Passenger Transportation,12,1,8.33
+Surveying and Mapping Services,12,0,0.0
+"Wholesale Appliances, Electrical, and Electronics",12,0,0.0
+"Wholesale Hardware, Plumbing, Heating Equipment",12,0,0.0
+Environmental Quality Programs,11,0,0.0
+Industrial Automation,11,6,54.55
+Online and Mail Order Retail,11,0,0.0
+"Physical, Occupational and Speech Therapists",11,0,0.0
+School and Employee Bus Services,11,0,0.0
+Solar Electric Power Generation,11,1,9.09
+Wood Product Manufacturing,11,0,0.0
+Economic Programs,10,0,0.0
+"Farming, Ranching, Forestry",10,0,0.0
+Landscaping Services,10,0,0.0
+"Leisure, Travel & Tourism",10,0,0.0
+Measuring and Control Instrument Manufacturing,10,2,20.0
+Natural Gas Distribution,10,0,0.0
+Real Estate and Equipment Rental Services,10,1,10.0
+Sports Teams and Clubs,10,0,0.0
+Wholesale Furniture and Home Furnishings,10,1,10.0
+Accessible Architecture and Design,9,0,0.0
+Alternative Dispute Resolution,9,4,44.44
+Alternative Fuel Vehicle Manufacturing,9,3,33.33
+Climate Data and Analytics,9,0,0.0
+Climate Technology Product Manufacturing,9,0,0.0
+Construction Hardware Manufacturing,9,0,0.0
+Cosmetics,9,0,0.0
+Dentists,9,0,0.0
+Design,9,0,0.0
+Electric Lighting Equipment Manufacturing,9,0,0.0
+Real Estate Agents and Brokers,9,0,0.0
+Rubber Products Manufacturing,9,0,0.0
+Wholesale Motor Vehicles and Parts,9,0,0.0
+Wine & Spirits,9,0,0.0
+"Claims Adjusting, Actuarial Services",8,1,12.5
+Commercial Real Estate,8,1,12.5
+Community Services,8,1,12.5
+Computer Networking,8,1,12.5
+Executive Search Services,8,2,25.0
+Furniture,8,0,0.0
+Housing Programs,8,0,0.0
+Oil and Coal Product Manufacturing,8,0,0.0
+Residential Building Construction,8,0,0.0
+Soap and Cleaning Product Manufacturing,8,0,0.0
+Wholesale Computer Equipment,8,1,12.5
+Wholesale Metals and Minerals,8,0,0.0
+Animal Feed Manufacturing,7,0,0.0
+Business Intelligence Platforms,7,5,71.43
+Computer Hardware,7,0,0.0
+Digital Accessibility Services,7,0,0.0
+Forestry and Logging,7,0,0.0
+Libraries,7,0,0.0
+Trusts and Estates,7,0,0.0
+Wholesale Luxury Goods and Jewelry,7,0,0.0
+Consumer Goods Rental,6,0,0.0
+Loan Brokers,6,0,0.0
+Meat Products Manufacturing,6,0,0.0
+Retail Office Supplies and Gifts,6,0,0.0
+Technical and Vocational Training,6,0,0.0
+Vehicle Repair and Maintenance,6,0,0.0
+Wholesale Petroleum and Petroleum Products,6,0,0.0
+Accommodation and Food Services,5,0,0.0
+Blockchain Services,5,0,0.0
+Commercial and Industrial Equipment Rental,5,0,0.0
+Communications Equipment Manufacturing,5,0,0.0
+Fine Art,5,0,0.0
+Footwear Manufacturing,5,0,0.0
+Funds and Trusts,5,0,0.0
+Glass Product Manufacturing,5,0,0.0
+Legislative Offices,5,0,0.0
+Packaging & Containers,5,0,0.0
+Personal Care Services,5,0,0.0
+Pipeline Transportation,5,0,0.0
+Program Development,5,1,20.0
+Retail Books and Printed News,5,0,0.0
+Spring and Wire Product Manufacturing,5,0,0.0
+Sugar and Confectionery Product Manufacturing,5,0,0.0
+Warehousing,5,0,0.0
+"Water, Waste, Steam, and Air Conditioning Services",5,0,0.0
+Wholesale Chemical and Allied Products,5,0,0.0
+Wholesale Recyclable Materials,5,0,0.0
+Animation and Post-production,4,0,0.0
+Caterers,4,0,0.0
+Correctional Institutions,4,0,0.0
+Janitorial Services,4,0,0.0
+Medical and Diagnostic Laboratories,4,0,0.0
+Retail Recyclable Materials & Used Merchandise,4,0,0.0
+Seafood Product Manufacturing,4,0,0.0
+Veterinary,4,0,0.0
+Wholesale Apparel and Sewing Supplies,4,0,0.0
+Wholesale Raw Farm Products,4,1,25.0
+Wineries,4,0,0.0
+Baked Goods Manufacturing,3,0,0.0
+"Bed-and-Breakfasts, Hostels, Homestays",3,0,0.0
+"Boilers, Tanks, and Shipping Container Manufacturing",3,0,0.0
+Conservation Programs,3,0,0.0
+Desktop Computing Software Products,3,1,33.33
+Horticulture,3,0,0.0
+Household Services,3,0,0.0
+Magnetic and Optical Media Manufacturing,3,1,33.33
+Museums,3,1,33.33
+Paper & Forest Products,3,0,0.0
+Performing Arts and Spectator Sports,3,0,0.0
+Personal and Laundry Services,3,0,0.0
+Retail Florists,3,0,0.0
+Securities and Commodity Exchanges,3,0,0.0
+Turned Products and Fastener Manufacturing,3,0,0.0
+Utility System Construction,3,0,0.0
+Wholesale Machinery,3,0,0.0
+Wind Electric Power Generation,3,0,0.0
+Amusement Parks and Arcades,2,0,0.0
+Credit Intermediation,2,0,0.0
+Mattress and Blinds Manufacturing,2,0,0.0
+"Metal Valve, Ball, and Roller Manufacturing",2,0,0.0
+Nonresidential Building Construction,2,0,0.0
+Online Media,2,0,0.0
+Pension Funds,2,0,0.0
+Retail Musical Instruments,2,0,0.0
+Theater Companies,2,0,0.0
+Transportation Equipment Manufacturing,2,0,0.0
+Urban Transit Services,2,0,0.0
+Wholesale Drugs and Sundries,2,0,0.0
+Wholesale Footwear,2,1,50.0
+Wholesale Paper Products,2,0,0.0
+Wholesale Photography Equipment and Supplies,2,0,0.0
+Abrasives and Nonmetallic Minerals Manufacturing,1,0,0.0
+Building Equipment Contractors,1,0,0.0
+Dairy,1,0,0.0
+Household and Institutional Furniture Manufacturing,1,0,0.0
+Maritime,1,0,0.0
+Public Assistance Programs,1,0,0.0
+Waste Treatment and Disposal,1,0,0.0
+Zoos and Botanical Gardens,1,0,0.0

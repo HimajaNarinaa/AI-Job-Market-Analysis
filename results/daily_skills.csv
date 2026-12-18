@@ -1,0 +1,1311 @@
+day,skill,postings
+2024-04-11,collaboration,1055
+2024-04-19,leadership,6619
+2024-04-17,communication,5684
+2024-04-11,typescript,45
+2024-04-19,excel,3519
+2024-04-15,sql,338
+2024-04-15,kafka,32
+2024-04-19,critical thinking,732
+2024-04-20,customer service,39
+2024-01-05,communication,2
+2024-01-05,teamwork,2
+2024-04-19,javascript,386
+2024-04-19,typescript,132
+2024-04-19,aws,695
+2024-04-19,c++,275
+2024-02-19,customer service,1
+2024-04-11,teamwork,548
+2024-03-21,collaboration,15
+2024-03-22,communication,27
+2024-04-09,critical thinking,248
+2024-04-06,communication,3044
+2024-04-05,c#,32
+2024-04-06,big data,38
+2024-04-06,databricks,8
+2024-03-12,leadership,33
+2024-04-06,snowflake,20
+2024-03-11,excel,12
+2024-04-02,communication,38
+2024-03-14,machine learning,1
+2024-03-14,llm,1
+2024-04-06,tensorflow,5
+2024-04-06,neural networks,4
+2024-04-07,leadership,37
+2024-04-07,html,5
+2024-03-15,teamwork,18
+2024-04-09,big data,34
+2024-04-08,data analysis,24
+2024-04-09,docker,59
+2024-04-01,teamwork,8
+2024-04-08,javascript,17
+2024-04-09,databricks,20
+2024-04-09,typescript,30
+2024-04-09,generative ai,33
+2024-04-09,c++,50
+2024-03-21,project management,7
+2024-03-21,customer service,14
+2024-03-15,power bi,5
+2024-03-15,python,13
+2024-04-08,postgresql,11
+2024-04-17,sql,381
+2024-04-17,llm,25
+2024-04-11,generative ai,26
+2024-04-11,critical thinking,232
+2024-04-11,css,99
+2024-04-12,critical thinking,177
+2024-03-18,java,12
+2024-03-18,javascript,7
+2024-04-12,snowflake,11
+2024-04-12,ai,148
+2024-04-12,computer vision,17
+2024-04-12,javascript,66
+2024-04-02,azure,2
+2024-03-22,leadership,9
+2024-04-10,power bi,2
+2024-04-15,generative ai,22
+2024-04-16,sql,263
+2024-04-16,excel,676
+2024-04-16,python,194
+2024-04-16,javascript,67
+2024-04-16,critical thinking,124
+2024-04-16,c++,38
+2024-04-15,c++,46
+2024-04-13,communication,5
+2024-04-13,time management,2
+2024-04-17,html,145
+2024-04-17,google cloud,134
+2024-04-17,scala,25
+2024-04-17,kubernetes,76
+2024-04-17,tableau,104
+2024-03-22,teamwork,3
+2024-04-18,javascript,736
+2024-04-18,power bi,295
+2024-03-24,communication,297
+2024-03-24,leadership,105
+2024-04-18,deep learning,75
+2024-04-18,nlp,94
+2024-04-18,neural networks,27
+2024-04-15,hadoop,27
+2024-03-24,python,17
+2024-04-18,chatgpt,11
+2024-04-18,hadoop,82
+2024-03-25,critical thinking,13
+2024-03-25,tableau,16
+2024-04-17,nlp,23
+2024-03-23,time management,22
+2024-04-01,customer service,11
+2024-04-20,c#,3
+2024-04-20,problem solving,28
+2024-04-17,kafka,38
+2024-04-17,pytorch,16
+2024-03-24,snowflake,2
+2024-04-02,javascript,2
+2024-04-02,css,1
+2024-04-20,aws,5
+2024-04-01,java,5
+2024-04-01,javascript,4
+2024-04-01,c#,2
+2024-04-05,communication,3033
+2024-04-17,leadership,2945
+2024-04-11,problem solving,1353
+2024-04-18,collaboration,4423
+2024-04-12,communication,2918
+2024-04-11,aws,269
+2024-04-19,css,218
+2024-04-19,mysql,94
+2024-04-19,docker,209
+2024-02-20,excel,1
+2024-04-12,collaboration,736
+2024-04-15,java,190
+2024-04-05,sql,206
+2024-04-04,excel,29
+2024-04-05,power bi,49
+2024-04-05,teamwork,358
+2024-03-11,databricks,1
+2024-04-05,machine learning,65
+2024-04-05,generative ai,15
+2024-04-06,excel,657
+2024-04-06,data analysis,135
+2024-04-06,python,181
+2024-04-06,aws,149
+2024-04-06,c++,38
+2024-04-06,html,61
+2024-04-04,teamwork,11
+2024-03-29,project management,8
+2024-04-02,collaboration,10
+2024-03-11,problem solving,11
+2024-03-11,python,4
+2024-03-11,sql,7
+2024-04-07,data analysis,7
+2024-04-06,typescript,22
+2024-03-12,project management,10
+2024-04-08,communication,552
+2024-04-08,aws,38
+2024-04-08,azure,35
+2024-04-09,python,242
+2024-04-09,sql,261
+2024-03-15,communication,68
+2024-04-09,machine learning,156
+2024-04-09,c#,58
+2024-04-08,ai,48
+2024-04-05,big data,23
+2024-04-04,c++,5
+2024-03-21,problem solving,15
+2024-04-18,c++,500
+2024-04-11,docker,87
+2024-04-11,kubernetes,96
+2024-04-11,time management,594
+2024-04-11,big data,57
+2024-04-11,oracle database,11
+2024-04-12,aws,129
+2024-04-11,computer vision,20
+2024-04-11,scala,33
+2024-04-11,deep learning,31
+2024-04-12,pytorch,17
+2024-04-02,google cloud,1
+2024-04-02,ai,7
+2024-04-02,tensorflow,1
+2024-04-12,postgresql,23
+2024-03-18,excel,16
+2024-04-15,power bi,71
+2024-04-14,customer service,2
+2024-04-15,llm,20
+2024-04-15,critical thinking,245
+2024-04-16,teamwork,240
+2024-04-17,snowflake,53
+2024-03-23,communication,118
+2024-03-23,collaboration,48
+2024-04-18,big data,232
+2024-04-18,docker,337
+2024-04-18,snowflake,160
+2024-04-15,gpt,3
+2024-03-25,customer service,67
+2024-04-15,deep learning,17
+2024-04-19,sql,1085
+2024-04-19,ai,749
+2024-04-19,computer vision,44
+2024-04-19,postgresql,108
+2024-04-19,big data,131
+2024-04-19,data analysis,758
+2024-03-25,teamwork,40
+2024-03-25,sql,19
+2024-04-10,html,7
+2024-04-19,oracle database,27
+2024-04-17,c++,90
+2024-03-23,excel,55
+2024-04-17,chatgpt,8
+2024-03-24,java,6
+2024-04-05,deep learning,7
+2024-03-22,data analysis,2
+2024-04-03,project management,11
+2024-04-03,llm,1
+2024-04-04,big data,1
+2024-03-29,data analysis,2
+2024-04-17,teamwork,720
+2024-04-11,tableau,108
+2024-04-18,time management,2196
+2024-04-12,excel,702
+2024-04-15,communication,4238
+2024-04-19,project management,2280
+2024-04-09,project management,598
+2024-04-19,customer service,5635
+2024-04-15,project management,678
+2024-04-15,customer service,1417
+2024-04-11,google cloud,125
+2024-04-15,snowflake,37
+2024-04-20,time management,12
+2024-04-19,problem solving,4328
+2024-04-12,customer service,1324
+2024-04-15,c#,64
+2024-03-22,problem solving,7
+2024-04-17,collaboration,1577
+2024-04-05,excel,843
+2024-04-05,docker,39
+2024-03-29,excel,9
+2024-03-11,ai,4
+2024-04-06,kubernetes,69
+2024-04-04,communication,104
+2024-03-12,ai,5
+2024-04-06,deep learning,17
+2024-04-07,customer service,59
+2024-04-07,java,7
+2024-04-07,teamwork,11
+2024-04-06,tableau,51
+2024-04-06,hadoop,12
+2024-04-04,project management,30
+2024-04-06,computer vision,19
+2024-04-08,c#,9
+2024-04-09,ai,261
+2024-04-09,kubernetes,66
+2024-04-09,javascript,116
+2024-04-09,html,112
+2024-04-04,python,7
+2024-03-15,customer service,29
+2024-04-11,python,340
+2024-04-11,snowflake,47
+2024-04-12,teamwork,429
+2024-03-18,collaboration,22
+2024-04-12,docker,43
+2024-03-18,critical thinking,14
+2024-04-12,machine learning,94
+2024-04-10,communication,75
+2024-04-02,nlp,1
+2024-04-12,tableau,59
+2024-03-22,customer service,6
+2024-03-18,customer service,32
+2024-03-18,html,3
+2024-04-15,data analysis,185
+2024-04-15,google cloud,66
+2024-04-15,mongodb,21
+2024-04-16,leadership,912
+2024-04-16,problem solving,739
+2024-04-16,time management,274
+2024-04-16,nlp,3
+2024-04-16,typescript,25
+2024-04-16,postgresql,32
+2024-04-16,tableau,65
+2024-04-17,css,71
+2024-04-17,aws,247
+2024-04-17,machine learning,177
+2024-04-17,data analysis,307
+2024-04-17,python,383
+2024-04-18,c#,494
+2024-03-24,teamwork,31
+2024-04-18,gpt,12
+2024-03-24,project management,36
+2024-04-19,machine learning,469
+2024-04-19,pytorch,50
+2024-03-25,leadership,125
+2024-04-10,css,7
+2024-04-17,c#,70
+2024-03-23,snowflake,4
+2024-04-17,typescript,41
+2024-03-23,machine learning,8
+2024-03-27,sql,3
+2024-04-20,azure,7
+2024-04-20,teamwork,11
+2024-04-20,collaboration,12
+2024-03-24,data analysis,13
+2024-04-03,ai,4
+2024-04-04,sql,14
+2024-03-23,google cloud,3
+2024-03-23,project management,33
+2024-04-17,hadoop,28
+2024-03-24,machine learning,11
+2024-03-25,big data,6
+2024-03-26,sql,5
+2024-04-01,c++,2
+2024-04-11,leadership,1983
+2024-04-05,time management,383
+2024-04-17,problem solving,1665
+2024-04-11,data analysis,251
+2024-04-18,customer service,6433
+2024-04-15,problem solving,1247
+2024-04-09,communication,4127
+2024-04-18,ai,1181
+2024-04-17,project management,956
+2024-04-16,collaboration,556
+2024-01-05,collaboration,2
+2024-04-19,teamwork,1676
+2024-04-05,project management,464
+2024-04-15,css,66
+2024-03-28,problem solving,9
+2024-03-28,excel,8
+2024-04-05,css,39
+2024-04-04,time management,14
+2024-04-05,postgresql,18
+2024-04-06,collaboration,711
+2024-04-06,ai,129
+2024-04-06,machine learning,92
+2024-03-12,collaboration,16
+2024-04-04,problem solving,54
+2024-03-29,communication,20
+2024-04-05,snowflake,24
+2024-03-22,time management,3
+2024-04-02,leadership,32
+2024-04-07,communication,150
+2024-04-07,big data,4
+2024-04-18,generative ai,108
+2024-04-06,scala,39
+2024-03-12,excel,9
+2024-04-08,critical thinking,29
+2024-04-08,excel,165
+2024-04-09,aws,155
+2024-04-09,data analysis,180
+2024-04-09,scala,16
+2024-04-09,azure,149
+2024-04-09,css,86
+2024-04-09,tableau,64
+2024-03-15,collaboration,30
+2024-04-09,prompt engineering,1
+2024-04-09,mongodb,29
+2024-04-09,llm,19
+2024-04-08,sql,36
+2024-04-08,machine learning,42
+2024-04-06,generative ai,16
+2024-04-09,snowflake,33
+2024-03-15,data analysis,4
+2024-03-15,sql,5
+2024-03-27,communication,17
+2024-04-08,nlp,1
+2024-04-11,spark,30
+2024-04-11,mysql,43
+2024-04-12,data analysis,159
+2024-04-12,c++,53
+2024-04-12,java,121
+2024-04-12,mysql,15
+2024-03-18,problem solving,19
+2024-04-12,azure,76
+2024-04-12,google cloud,55
+2024-04-12,tensorflow,16
+2024-04-12,nlp,18
+2024-04-10,problem solving,29
+2024-04-02,hadoop,3
+2024-04-02,pytorch,1
+2024-04-10,azure,2
+2024-04-10,critical thinking,8
+2024-04-15,time management,619
+2024-04-15,databricks,27
+2024-04-16,data analysis,124
+2024-04-16,css,42
+2024-04-16,azure,141
+2024-04-16,snowflake,32
+2024-03-21,leadership,20
+2024-04-17,java,220
+2024-03-23,teamwork,18
+2024-04-17,azure,259
+2024-04-17,deep learning,19
+2024-03-23,leadership,100
+2024-04-18,google cloud,434
+2024-04-16,tensorflow,7
+2024-04-16,pytorch,5
+2024-04-18,kubernetes,377
+2024-04-18,oracle database,49
+2024-03-21,google cloud,1
+2024-03-24,docker,2
+2024-04-19,generative ai,113
+2024-03-25,python,18
+2024-04-19,chatgpt,13
+2024-03-23,customer service,28
+2024-04-01,excel,9
+2024-03-24,big data,1
+2024-03-23,c++,4
+2024-03-31,communication,1
+2024-03-28,teamwork,3
+2024-04-01,problem solving,9
+2024-04-04,tableau,5
+2024-04-17,tensorflow,17
+2024-04-02,project management,6
+2024-04-02,html,1
+2024-03-28,aws,4
+2024-04-20,google cloud,4
+2024-03-25,docker,3
+2024-04-20,data analysis,4
+2024-04-11,communication,4566
+2024-04-11,excel,1198
+2024-04-18,data analysis,890
+2024-04-18,html,647
+2023-12-05,leadership,1
+2024-01-05,problem solving,2
+2024-01-05,css,2
+2024-04-18,python,1561
+2024-02-19,communication,2
+2024-02-19,teamwork,1
+2024-02-19,collaboration,1
+2024-04-15,tableau,73
+2024-04-18,spark,88
+2024-04-18,databricks,108
+2024-04-03,communication,39
+2024-04-05,customer service,1205
+2024-04-05,google cloud,49
+2024-04-05,oracle database,3
+2024-04-05,ai,124
+2024-04-06,leadership,1522
+2024-04-06,customer service,1552
+2024-04-06,teamwork,345
+2024-03-12,communication,53
+2024-04-06,docker,76
+2024-03-28,collaboration,7
+2024-04-07,python,8
+2024-04-07,sql,13
+2024-04-07,critical thinking,6
+2024-04-07,ai,11
+2024-04-06,kafka,33
+2024-04-01,communication,78
+2024-04-08,leadership,336
+2024-04-09,excel,819
+2024-04-08,docker,9
+2024-04-09,hadoop,22
+2024-04-09,power bi,60
+2024-03-15,excel,31
+2024-04-07,time management,14
+2024-04-05,llm,17
+2024-04-05,gpt,2
+2024-03-15,javascript,2
+2024-03-15,scala,1
+2024-03-15,aws,8
+2024-04-17,postgresql,41
+2024-04-11,ai,252
+2024-04-11,postgresql,35
+2024-04-11,html,126
+2024-04-12,c#,30
+2024-04-12,kubernetes,45
+2024-03-18,aws,10
+2024-04-12,spark,11
+2024-04-12,big data,25
+2024-03-18,leadership,32
+2024-04-11,nlp,25
+2024-04-11,pytorch,25
+2024-04-12,llm,25
+2024-04-12,power bi,32
+2024-04-15,excel,1130
+2024-04-15,mysql,22
+2024-04-15,machine learning,106
+2024-04-15,docker,70
+2024-04-15,typescript,32
+2024-04-16,customer service,780
+2024-04-16,llm,13
+2024-04-16,docker,38
+2024-04-16,spark,20
+2024-04-17,time management,702
+2024-04-17,customer service,2461
+2024-04-17,neural networks,6
+2024-03-23,problem solving,42
+2024-04-18,aws,926
+2024-04-18,kafka,174
+2024-04-16,computer vision,6
+2024-04-18,postgresql,153
+2024-04-18,prompt engineering,13
+2024-04-18,computer vision,47
+2024-03-25,communication,171
+2024-03-25,problem solving,60
+2024-03-24,aws,10
+2024-03-24,kubernetes,3
+2024-04-19,nlp,82
+2024-03-25,data analysis,21
+2024-03-25,collaboration,80
+2024-03-25,machine learning,33
+2024-04-19,mongodb,73
+2024-03-23,tableau,7
+2024-04-17,oracle database,11
+2024-04-03,leadership,18
+2024-04-03,generative ai,1
+2024-03-25,ai,24
+2024-04-16,generative ai,13
+2024-03-25,aws,12
+2024-04-02,java,3
+2024-04-01,python,3
+2024-04-11,project management,819
+2024-04-18,communication,17583
+2024-04-19,communication,14604
+2024-04-17,excel,1495
+2024-04-12,leadership,1288
+2024-04-18,teamwork,2081
+2023-12-05,time management,1
+2024-04-16,communication,2396
+2024-04-19,python,960
+2024-04-19,java,558
+2024-04-05,collaboration,705
+2024-03-15,leadership,52
+2024-04-09,customer service,1916
+2024-04-05,aws,131
+2024-04-05,kubernetes,42
+2024-04-05,data analysis,156
+2024-04-05,tableau,46
+2024-04-05,python,166
+2024-04-05,c++,46
+2024-04-06,javascript,67
+2024-04-06,c#,23
+2024-04-04,leadership,45
+2024-03-29,leadership,11
+2024-03-29,problem solving,3
+2024-03-28,leadership,13
+2024-04-02,aws,14
+2024-03-11,aws,10
+2024-04-06,nlp,23
+2024-04-07,css,6
+2024-04-07,excel,25
+2024-03-12,java,1
+2024-04-08,teamwork,85
+2024-04-09,teamwork,431
+2024-04-09,kafka,22
+2024-04-09,computer vision,14
+2024-04-09,java,128
+2024-04-09,mysql,44
+2024-04-09,deep learning,18
+2024-04-06,postgresql,30
+2024-04-04,ai,9
+2024-04-08,mongodb,5
+2024-03-27,problem solving,4
+2024-03-15,java,8
+2024-03-15,docker,5
+2024-04-08,python,39
+2024-03-15,ai,17
+2024-04-11,javascript,139
+2024-04-11,databricks,37
+2024-04-11,machine learning,158
+2024-04-11,c++,87
+2024-04-11,c#,67
+2024-03-18,teamwork,11
+2024-03-17,communication,32
+2024-04-12,scala,31
+2024-04-12,neural networks,22
+2024-04-12,deep learning,12
+2024-04-10,leadership,37
+2024-04-02,python,7
+2024-04-02,sql,6
+2024-04-02,data analysis,3
+2024-04-11,mongodb,21
+2024-03-17,data analysis,3
+2024-04-15,teamwork,446
+2024-04-15,kubernetes,73
+2024-04-15,big data,35
+2024-04-16,oracle database,11
+2024-04-16,c#,48
+2024-04-16,ai,111
+2024-04-16,aws,161
+2024-04-16,kafka,28
+2024-04-16,scala,17
+2024-04-16,databricks,22
+2024-03-21,excel,14
+2024-04-17,javascript,151
+2024-04-17,generative ai,32
+2024-04-17,big data,68
+2024-04-17,power bi,79
+2024-04-18,project management,2893
+2024-04-18,java,788
+2024-04-18,critical thinking,1070
+2024-03-21,time management,4
+2024-03-24,mysql,1
+2024-04-19,databricks,56
+2024-04-19,tensorflow,48
+2024-04-19,snowflake,91
+2024-03-25,excel,38
+2024-04-19,kafka,117
+2024-04-19,neural networks,30
+2024-04-19,spark,46
+2024-03-23,javascript,2
+2024-03-23,sql,15
+2024-03-24,scala,1
+2024-03-23,llm,1
+2024-03-31,leadership,1
+2024-03-31,project management,2
+2024-03-27,project management,3
+2024-03-24,critical thinking,8
+2024-04-02,mongodb,1
+2024-04-20,critical thinking,6
+2024-04-11,customer service,1457
+2024-04-19,collaboration,3566
+2023-12-05,critical thinking,1
+2024-04-19,html,362
+2024-04-18,sql,1682
+2024-04-11,sql,414
+2024-04-12,problem solving,809
+2024-04-19,time management,1781
+2024-04-15,javascript,108
+2024-04-15,leadership,1842
+2024-04-06,time management,512
+2024-04-03,problem solving,11
+2024-04-05,leadership,1479
+2024-04-05,kafka,21
+2024-04-05,javascript,70
+2024-04-05,html,79
+2024-04-05,critical thinking,170
+2024-04-05,typescript,18
+2024-03-29,time management,4
+2024-04-05,computer vision,10
+2024-04-06,problem solving,775
+2024-04-06,azure,130
+2024-03-12,customer service,29
+2024-04-04,machine learning,6
+2024-03-26,leadership,20
+2024-04-06,pytorch,8
+2024-04-06,critical thinking,157
+2024-04-07,problem solving,42
+2024-04-07,javascript,4
+2024-04-18,machine learning,599
+2024-04-06,google cloud,87
+2024-03-12,typescript,2
+2024-04-09,leadership,1675
+2024-04-08,customer service,286
+2024-04-08,collaboration,155
+2024-04-08,google cloud,13
+2024-04-08,kubernetes,11
+2024-04-09,collaboration,915
+2024-04-08,llm,7
+2024-04-09,tensorflow,19
+2024-04-09,gpt,2
+2024-04-09,postgresql,55
+2024-04-05,spark,4
+2024-04-05,databricks,11
+2024-04-11,kafka,47
+2024-04-11,llm,26
+2024-04-12,time management,528
+2024-04-12,python,206
+2024-04-12,html,53
+2024-04-12,sql,190
+2024-04-11,neural networks,13
+2024-03-17,aws,2
+2024-03-18,communication,78
+2024-04-12,gpt,3
+2024-04-12,kafka,23
+2024-04-15,postgresql,30
+2024-04-15,collaboration,949
+2024-04-16,machine learning,71
+2024-04-16,mysql,23
+2024-04-16,mongodb,15
+2024-04-16,kubernetes,44
+2024-04-16,hadoop,19
+2024-04-14,leadership,4
+2024-04-17,critical thinking,366
+2024-04-17,databricks,31
+2024-04-17,mongodb,28
+2024-04-18,css,275
+2024-04-18,mysql,126
+2024-04-18,tableau,331
+2024-04-18,scala,104
+2024-04-18,typescript,126
+2024-04-15,oracle database,6
+2024-04-15,nlp,14
+2024-04-15,tensorflow,12
+2024-04-15,pytorch,15
+2024-04-18,tensorflow,68
+2024-03-24,sql,15
+2024-03-24,azure,4
+2024-04-19,azure,651
+2024-03-25,project management,40
+2024-04-10,c#,2
+2024-04-10,sql,9
+2024-04-19,llm,97
+2024-04-19,prompt engineering,5
+2024-04-19,hadoop,63
+2024-03-23,azure,5
+2024-04-01,leadership,20
+2024-03-23,java,5
+2024-04-20,communication,92
+2024-04-20,sql,8
+2024-04-20,leadership,32
+2024-04-20,excel,27
+2024-04-20,project management,9
+2024-04-01,project management,2
+2024-04-01,sql,4
+2024-04-18,leadership,7944
+2024-04-18,problem solving,5325
+2024-04-11,power bi,97
+2024-04-12,project management,399
+2024-04-18,excel,4638
+2024-04-11,java,222
+2024-04-15,python,244
+2024-04-15,aws,206
+2023-12-05,customer service,1
+2024-01-05,project management,2
+2024-04-15,html,82
+2024-04-18,azure,902
+2024-03-21,communication,40
+2024-04-09,problem solving,1201
+2024-04-05,java,114
+2024-04-05,problem solving,959
+2024-04-05,azure,121
+2024-04-04,customer service,49
+2024-03-11,communication,33
+2024-04-06,project management,354
+2024-04-06,sql,178
+2024-04-06,power bi,46
+2024-04-05,mysql,26
+2024-03-28,communication,21
+2024-04-04,collaboration,43
+2024-04-04,aws,12
+2024-04-06,java,98
+2024-04-07,collaboration,22
+2024-04-06,css,35
+2024-04-01,ai,46
+2024-04-06,mongodb,13
+2024-03-12,javascript,1
+2024-04-08,problem solving,206
+2024-04-09,time management,628
+2024-04-09,nlp,13
+2024-04-09,google cloud,67
+2024-04-09,pytorch,24
+2024-04-08,project management,110
+2024-03-15,project management,15
+2024-04-08,java,27
+2024-04-08,time management,68
+2024-03-11,project management,9
+2024-03-12,problem solving,20
+2024-04-06,llm,11
+2024-04-08,power bi,7
+2024-03-15,google cloud,3
+2024-04-11,azure,255
+2024-03-18,typescript,6
+2024-04-12,databricks,10
+2024-04-11,tensorflow,18
+2024-04-12,generative ai,30
+2024-04-02,big data,3
+2024-04-02,machine learning,7
+2024-04-02,deep learning,1
+2024-03-22,project management,4
+2024-03-17,ai,3
+2024-04-11,hadoop,29
+2024-04-15,azure,156
+2024-04-15,ai,201
+2024-04-15,spark,17
+2024-04-16,project management,409
+2024-04-16,html,64
+2024-04-16,java,124
+2024-04-16,google cloud,59
+2024-04-16,big data,31
+2024-04-16,power bi,52
+2024-03-21,teamwork,6
+2024-04-17,ai,326
+2024-04-17,computer vision,25
+2024-04-17,mysql,36
+2024-04-17,docker,71
+2024-04-02,teamwork,5
+2024-04-18,llm,115
+2024-03-24,customer service,165
+2024-04-18,mongodb,84
+2024-04-18,pytorch,68
+2024-04-19,scala,89
+2024-04-19,power bi,257
+2024-04-19,tableau,273
+2024-04-19,c#,249
+2024-04-19,deep learning,65
+2024-04-19,google cloud,289
+2024-04-19,kubernetes,247
+2024-03-23,python,17
+2024-03-24,excel,46
+2024-03-24,tableau,6
+2024-03-24,problem solving,155
+2024-03-24,collaboration,59
+2024-04-02,mysql,2
+2024-03-26,problem solving,9
+2024-03-25,kubernetes,3
+2024-02-13,communication,1
+2024-03-12,aws,1
+2024-03-21,sql,2
+2024-04-03,collaboration,9
+2024-04-07,hadoop,1
+2024-04-04,google cloud,2
+2024-03-11,teamwork,4
+2024-04-06,oracle database,5
+2024-04-08,typescript,3
+2024-04-08,html,9
+2024-03-29,python,1
+2024-03-29,tableau,2
+2024-04-02,excel,14
+2024-04-12,css,45
+2024-04-12,mongodb,13
+2024-03-18,sql,3
+2024-03-17,project management,6
+2024-04-01,mysql,1
+2024-04-02,customer service,7
+2024-03-25,google cloud,2
+2024-04-03,python,3
+2024-04-03,java,2
+2024-04-03,sql,5
+2024-04-20,tableau,2
+2024-04-20,ai,6
+2024-04-10,generative ai,4
+2024-04-10,data analysis,2
+2024-03-21,spark,1
+2024-03-21,big data,1
+2024-04-07,google cloud,4
+2024-04-06,mysql,20
+2024-03-15,problem solving,24
+2024-04-07,spark,1
+2024-03-11,customer service,11
+2024-04-04,snowflake,1
+2024-03-29,java,1
+2024-04-03,machine learning,3
+2024-04-12,hadoop,5
+2024-03-17,customer service,10
+2024-03-26,project management,8
+2024-03-26,critical thinking,1
+2024-03-26,excel,6
+2024-03-21,c#,4
+2024-04-10,collaboration,23
+2024-03-24,time management,13
+2024-04-03,customer service,5
+2024-04-04,html,2
+2024-03-24,google cloud,3
+2024-04-03,aws,7
+2024-04-10,excel,25
+2024-04-10,customer service,14
+2024-01-16,communication,1
+2024-03-07,leadership,1
+2024-03-07,customer service,1
+2024-03-21,aws,2
+2024-04-07,project management,12
+2024-03-15,c++,5
+2024-04-09,neural networks,6
+2024-04-04,power bi,2
+2024-03-28,critical thinking,2
+2024-03-29,sql,3
+2024-03-17,time management,4
+2024-03-18,project management,11
+2024-04-01,google cloud,2
+2024-03-21,java,1
+2024-03-21,machine learning,2
+2024-04-15,computer vision,19
+2024-04-14,communication,9
+2024-03-21,tableau,1
+2024-03-21,javascript,2
+2024-03-24,ai,14
+2024-03-24,postgresql,1
+2024-03-25,power bi,9
+2024-04-20,hadoop,1
+2024-04-13,collaboration,5
+2024-03-19,communication,6
+2024-03-11,leadership,22
+2024-03-12,time management,6
+2024-04-05,nlp,10
+2024-04-04,kafka,1
+2024-04-04,databricks,1
+2024-04-01,collaboration,6
+2024-04-08,kafka,8
+2024-04-10,javascript,3
+2024-04-10,ai,6
+2024-03-19,critical thinking,2
+2024-04-10,project management,14
+2024-03-17,leadership,14
+2024-03-28,sql,3
+2024-03-29,machine learning,3
+2024-04-20,machine learning,5
+2024-03-26,big data,1
+2024-01-16,time management,1
+2024-02-14,project management,1
+2024-03-20,communication,8
+2024-03-12,html,2
+2024-03-28,kubernetes,1
+2024-03-19,aws,1
+2024-04-07,typescript,3
+2024-04-07,machine learning,3
+2024-04-07,scala,2
+2024-04-09,spark,9
+2024-04-01,time management,6
+2024-03-26,communication,23
+2024-04-14,excel,6
+2024-04-17,prompt engineering,4
+2024-03-24,typescript,2
+2024-03-25,azure,5
+2024-04-03,scala,1
+2024-04-17,spark,19
+2024-03-26,aws,3
+2024-04-20,power bi,1
+2024-03-12,data analysis,3
+2024-03-12,critical thinking,1
+2024-04-01,aws,8
+2024-03-14,communication,3
+2024-04-07,aws,5
+2024-04-08,tableau,13
+2024-04-08,generative ai,4
+2024-04-08,scala,5
+2024-04-10,mysql,1
+2024-04-12,typescript,28
+2024-03-17,excel,11
+2024-04-02,time management,3
+2024-03-21,c++,3
+2024-04-15,scala,18
+2024-04-03,hadoop,1
+2024-04-03,big data,1
+2024-04-20,python,11
+2024-03-26,python,2
+2024-03-26,nlp,1
+2024-04-01,generative ai,1
+2024-03-14,leadership,2
+2024-03-29,teamwork,1
+2024-03-11,collaboration,9
+2024-04-05,mongodb,5
+2024-04-08,c++,20
+2024-04-11,chatgpt,8
+2024-03-19,problem solving,2
+2024-03-18,data analysis,1
+2024-04-14,problem solving,2
+2024-04-01,tableau,4
+2024-03-28,tableau,2
+2024-03-25,hadoop,2
+2024-04-20,big data,1
+2024-03-26,machine learning,3
+2024-03-20,project management,2
+2024-03-19,leadership,5
+2024-03-19,excel,1
+2024-03-12,generative ai,1
+2024-03-14,collaboration,2
+2024-03-28,c++,2
+2024-04-07,c++,4
+2024-04-07,kafka,1
+2024-03-25,time management,15
+2024-04-04,azure,5
+2024-04-08,big data,6
+2024-04-08,hadoop,5
+2024-03-18,time management,6
+2024-03-18,c#,1
+2024-03-21,python,3
+2024-03-21,ai,1
+2024-04-19,gpt,6
+2024-03-25,deep learning,3
+2024-03-23,critical thinking,5
+2024-03-26,customer service,9
+2024-04-10,teamwork,13
+2024-03-28,data analysis,1
+2024-04-03,excel,13
+2024-04-03,kubernetes,1
+2024-04-04,data analysis,9
+2024-04-07,generative ai,1
+2024-04-08,tensorflow,3
+2024-03-15,typescript,1
+2024-03-18,docker,1
+2024-04-15,chatgpt,4
+2024-04-08,snowflake,1
+2024-03-26,teamwork,3
+2024-03-11,critical thinking,2
+2024-03-22,scala,1
+2024-03-22,sql,2
+2024-03-27,java,1
+2024-04-07,c#,4
+2024-04-04,critical thinking,5
+2024-03-29,customer service,3
+2024-04-03,data analysis,4
+2024-03-17,machine learning,3
+2024-04-14,collaboration,1
+2024-03-22,hadoop,1
+2024-03-27,ai,3
+2024-03-15,time management,8
+2024-04-05,hadoop,8
+2024-04-10,time management,8
+2024-03-22,collaboration,6
+2024-03-25,javascript,1
+2024-04-10,aws,6
+2024-04-20,llm,2
+2024-03-11,time management,5
+2024-04-02,c++,1
+2024-04-02,c#,1
+2024-04-02,generative ai,3
+2024-03-13,communication,2
+2024-03-15,css,2
+2024-03-17,collaboration,8
+2024-03-17,generative ai,2
+2024-03-25,c++,5
+2024-03-23,data analysis,6
+2024-03-25,java,8
+2024-03-26,ai,2
+2024-04-20,c++,4
+2024-03-22,python,1
+2024-04-01,power bi,1
+2024-03-27,leadership,8
+2024-03-27,aws,2
+2024-03-11,machine learning,4
+2024-03-14,project management,3
+2024-04-07,azure,4
+2024-03-20,excel,1
+2024-03-15,c#,2
+2024-04-08,deep learning,4
+2024-04-08,mysql,6
+2024-03-15,html,2
+2024-03-28,time management,4
+2024-03-17,computer vision,2
+2024-03-18,ai,1
+2024-03-21,critical thinking,2
+2024-03-23,hadoop,1
+2024-03-26,data analysis,1
+2024-03-24,c++,7
+2024-04-01,critical thinking,2
+2024-04-14,project management,1
+2024-04-20,java,3
+2024-03-22,big data,1
+2024-03-27,machine learning,3
+2024-04-07,computer vision,1
+2024-03-13,leadership,3
+2024-03-15,critical thinking,4
+2024-03-15,kafka,2
+2024-03-27,collaboration,5
+2024-04-02,problem solving,5
+2024-03-25,html,1
+2024-03-25,kafka,1
+2024-02-29,communication,1
+2024-03-12,teamwork,6
+2024-03-28,power bi,1
+2024-03-22,excel,2
+2024-03-27,computer vision,2
+2024-03-11,java,2
+2024-03-11,c++,2
+2024-03-11,big data,1
+2024-03-29,collaboration,4
+2024-04-12,oracle database,2
+2024-03-17,problem solving,10
+2024-03-18,azure,3
+2024-03-25,snowflake,4
+2024-03-25,spark,1
+2024-03-27,python,1
+2024-03-27,c++,1
+2024-03-11,c#,1
+2024-04-04,java,2
+2024-04-08,pytorch,2
+2024-04-08,css,1
+2024-03-26,collaboration,4
+2024-03-06,communication,1
+2024-03-15,azure,1
+2024-03-18,python,3
+2024-03-26,time management,2
+2024-03-23,aws,4
+2024-04-20,deep learning,1
+2024-04-20,nlp,1
+2024-04-14,sql,1
+2024-03-25,llm,3
+2024-03-26,c++,1
+2024-04-13,ai,1
+2024-04-20,html,1
+2024-04-20,kubernetes,1
+2024-01-26,collaboration,1
+2024-04-06,spark,7
+2024-04-03,c++,1
+2024-04-04,postgresql,1
+2024-03-25,pytorch,3
+2024-04-13,sql,1
+2024-03-24,power bi,2
+2024-03-26,java,1
+2024-03-29,html,1
+2024-03-29,css,1
+2024-04-13,docker,2
+2024-04-13,machine learning,1
+2024-04-13,nlp,1
+2024-04-13,llm,1
+2024-03-25,oracle database,1
+2024-04-20,docker,1
+2023-12-21,customer service,1
+2024-01-26,communication,1
+2024-03-01,communication,1
+2024-03-15,tableau,4
+2024-04-04,mysql,1
+2024-04-06,prompt engineering,1
+2024-03-18,kubernetes,2
+2024-03-25,generative ai,2
+2024-04-13,google cloud,1
+2024-03-13,excel,2
+2024-04-03,c#,1
+2024-04-04,docker,2
+2024-03-15,kubernetes,3
+2024-04-17,gpt,2
+2024-04-13,pytorch,1
+2024-03-14,critical thinking,1
+2024-04-08,oracle database,1
+2024-03-21,mysql,1
+2024-04-11,gpt,5
+2024-04-20,neural networks,1
+2024-04-13,aws,2
+2024-03-20,collaboration,2
+2024-04-05,chatgpt,2
+2024-04-10,java,4
+2024-03-25,nlp,1
+2024-03-25,tensorflow,2
+2024-04-13,python,3
+2024-03-23,c#,2
+2024-04-02,databricks,1
+2024-03-26,computer vision,1
+2024-03-26,generative ai,1
+2024-03-24,llm,5
+2024-04-13,kubernetes,2
+2024-04-13,spark,1
+2024-04-20,javascript,3
+2024-04-20,scala,1
+2024-02-05,llm,1
+2024-03-20,leadership,4
+2024-03-12,sql,3
+2024-03-15,machine learning,10
+2024-04-02,scala,2
+2024-03-20,time management,1
+2024-04-15,neural networks,3
+2024-03-24,c#,2
+2024-04-13,power bi,1
+2024-04-02,spark,1
+2024-03-27,excel,3
+2024-03-24,databricks,2
+2024-04-13,generative ai,1
+2023-12-21,communication,1
+2024-03-14,problem solving,1
+2024-03-15,mysql,1
+2024-04-04,javascript,3
+2024-04-20,css,3
+2024-03-11,html,1
+2024-03-11,css,1
+2024-03-12,google cloud,1
+2024-03-17,sql,2
+2024-03-24,deep learning,4
+2024-04-05,tensorflow,4
+2024-04-07,chatgpt,1
+2024-03-23,computer vision,1
+2024-01-26,c++,1
+2024-04-07,docker,2
+2024-03-14,data analysis,1
+2024-03-22,tableau,1
+2024-03-22,critical thinking,3
+2024-04-10,hadoop,1
+2024-03-11,javascript,1
+2024-03-23,typescript,1
+2024-03-24,pytorch,3
+2024-04-10,scala,1
+2024-04-10,big data,2
+2024-01-26,python,1
+2024-04-05,neural networks,2
+2024-04-05,scala,4
+2024-03-19,project management,2
+2024-03-11,computer vision,1
+2024-03-11,typescript,1
+2024-03-12,css,1
+2024-04-01,azure,1
+2024-04-12,chatgpt,1
+2024-04-15,prompt engineering,1
+2024-03-24,tensorflow,2
+2024-03-23,big data,2
+2024-03-12,python,4
+2024-04-07,kubernetes,2
+2024-03-16,problem solving,1
+2024-03-16,customer service,1
+2024-03-17,big data,1
+2024-03-23,postgresql,1
+2024-04-10,llm,1
+2024-04-20,postgresql,1
+2024-03-24,generative ai,4
+2024-03-29,aws,2
+2024-03-11,nlp,1
+2024-03-12,tableau,2
+2024-04-05,pytorch,4
+2024-04-08,computer vision,6
+2024-03-16,leadership,1
+2024-03-24,html,2
+2024-04-03,critical thinking,1
+2024-04-10,python,2
+2024-04-20,mongodb,1
+2024-03-25,computer vision,2
+2024-03-28,azure,1
+2024-04-04,deep learning,1
+2024-04-07,nlp,1
+2024-04-07,llm,1
+2024-03-21,html,1
+2024-03-27,customer service,1
+2024-03-13,aws,1
+2024-03-28,c#,1
+2024-04-01,postgresql,1
+2024-03-23,css,1
+2024-03-28,google cloud,1
+2024-03-28,llm,1
+2024-04-04,typescript,1
+2024-03-28,customer service,3
+2024-04-16,neural networks,3
+2024-03-23,databricks,1
+2024-04-12,prompt engineering,2
+2024-03-23,gpt,1
+2024-04-04,tensorflow,1
+2024-04-04,pytorch,1
+2024-03-17,teamwork,1
+2024-03-24,javascript,2
+2024-03-28,ai,1
+2024-03-28,generative ai,1
+2024-04-04,hadoop,1
+2024-04-07,tableau,2
+2024-03-28,python,1
+2024-04-09,oracle database,1
+2024-04-16,deep learning,3
+2024-03-23,power bi,2
+2024-04-04,c#,1
+2024-04-04,mongodb,1
+2024-03-23,html,2
+2024-03-15,computer vision,2
+2024-04-10,machine learning,2
+2024-04-02,kubernetes,1
+2024-04-02,computer vision,1
+2024-04-13,postgresql,1
+2024-01-08,communication,1
+2024-01-08,python,1
+2024-01-08,ai,1
+2024-04-07,power bi,1
+2024-03-23,generative ai,2
+2024-03-28,project management,1
+2024-01-08,docker,1
+2024-01-08,snowflake,1
+2024-04-03,javascript,1
+2024-03-18,machine learning,1
+2024-04-13,teamwork,1
+2024-04-02,docker,1
+2024-04-02,tableau,1
+2024-04-03,typescript,1
+2024-03-12,machine learning,2
+2024-03-15,postgresql,1
+2024-01-08,data analysis,1
+2024-04-03,html,1
+2024-04-07,snowflake,1
+2024-04-09,chatgpt,1
+2024-04-10,deep learning,1
+2024-03-29,azure,1
+2024-03-23,ai,4
+2024-04-13,customer service,2
+2024-03-23,kafka,1
+2024-04-13,kafka,1
+2024-01-08,sql,1
+2024-01-08,aws,1
+2024-01-08,azure,1
+2024-01-08,google cloud,1
+2024-03-11,data analysis,1
+2024-03-18,snowflake,1
+2024-03-24,hadoop,1
+2024-03-24,computer vision,1
+2024-04-13,java,1
+2024-01-08,databricks,1
+2024-01-08,machine learning,1
+2024-03-05,leadership,1
+2024-03-20,problem solving,1
+2024-03-18,google cloud,1
+2024-03-18,spark,1
+2024-03-29,c#,1
+2024-04-13,data analysis,1
+2024-04-03,mysql,2
+2024-01-08,collaboration,1
+2024-01-08,kubernetes,1
+2024-04-03,teamwork,3
+2024-04-03,css,1
+2024-03-20,customer service,1
+2024-04-02,critical thinking,1
+2024-03-22,machine learning,1
+2024-03-22,computer vision,1
+2024-03-22,tensorflow,1
+2024-03-15,deep learning,1
+2024-03-17,java,1
+2024-04-13,javascript,1
+2024-01-24,collaboration,1
+2024-03-22,generative ai,1
+2024-03-15,generative ai,1
+2024-04-04,kubernetes,2
+2024-03-17,c#,1
+2024-04-10,c++,1
+2024-03-27,llm,1
+2024-04-13,leadership,1
+2024-02-12,critical thinking,1
+2024-03-22,aws,1
+2024-03-27,generative ai,1
+2024-03-25,neural networks,1
+2024-03-22,ai,1
+2024-03-22,deep learning,1
+2024-04-03,time management,1
+2024-03-17,python,1
+2024-03-17,c++,1
+2024-04-13,typescript,1
+2024-02-12,customer service,1
+2024-03-11,generative ai,1
+2024-04-06,gpt,2
+2024-03-20,teamwork,1
+2024-04-10,tableau,1
+2024-03-17,azure,1
+2024-03-27,teamwork,1
+2024-04-08,spark,1
+2024-03-25,c#,1
+2024-03-26,tableau,1
+2024-01-24,leadership,1
+2024-04-04,scala,1
+2024-03-12,c++,1
+2024-03-18,tableau,1
+2024-03-27,deep learning,1
+2024-03-27,nlp,1
+2024-04-13,problem solving,1
+2024-03-12,big data,1
+2024-04-11,prompt engineering,1

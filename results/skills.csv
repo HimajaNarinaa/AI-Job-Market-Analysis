@@ -1,0 +1,52 @@
+skill,postings,pct,ai_jobs,category
+communication,64365,51.97,2447,Professional
+leadership,29355,23.7,1294,Professional
+customer service,25068,20.24,254,Professional
+problem solving,19183,15.49,1019,Professional
+excel,16255,13.12,385,Analytics
+collaboration,15802,12.76,1121,Professional
+project management,10248,8.27,480,Professional
+time management,8444,6.82,175,Professional
+teamwork,7572,6.11,253,Professional
+sql,5183,4.18,969,Databases
+python,4648,3.75,1529,Programming
+ai,3701,2.99,3701,AI/ML
+critical thinking,3639,2.94,155,Professional
+data analysis,3259,2.63,426,Analytics
+aws,3239,2.62,646,Cloud
+azure,2918,2.36,502,Cloud
+java,2664,2.15,479,Programming
+machine learning,2142,1.73,2142,AI/ML
+javascript,1962,1.58,445,Programming
+html,1772,1.43,346,Programming
+google cloud,1408,1.14,339,Cloud
+c++,1294,1.04,508,Programming
+tableau,1245,1.01,217,Analytics
+c#,1174,0.95,325,Programming
+kubernetes,1168,0.94,222,Cloud
+power bi,1072,0.87,133,Analytics
+docker,1058,0.85,210,Cloud
+css,1003,0.81,123,Programming
+big data,707,0.57,323,Big Data
+kafka,550,0.44,108,Big Data
+postgresql,543,0.44,102,Databases
+snowflake,523,0.42,158,Big Data
+typescript,521,0.42,79,Programming
+mysql,465,0.38,100,Databases
+generative ai,440,0.36,440,Generative AI
+llm,394,0.32,394,Generative AI
+scala,392,0.32,196,Programming
+databricks,337,0.27,142,Big Data
+nlp,314,0.25,314,AI/ML
+hadoop,313,0.25,125,Big Data
+mongodb,310,0.25,82,Databases
+deep learning,282,0.23,282,AI/ML
+spark,258,0.21,109,Big Data
+pytorch,243,0.2,243,AI/ML
+computer vision,242,0.2,242,AI/ML
+tensorflow,224,0.18,224,AI/ML
+oracle database,128,0.1,9,Databases
+neural networks,118,0.1,118,AI/ML
+chatgpt,49,0.04,49,Generative AI
+gpt,38,0.03,38,Generative AI
+prompt engineering,28,0.02,28,Generative AI
